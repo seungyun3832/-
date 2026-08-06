@@ -1,0 +1,10 @@
+{
+  "name": "아이안심 지도",
+  "description": "전국 어린이보호구역 안전 모니터링 및 위험 사각지대 시각화 서비스",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
